@@ -1,0 +1,42 @@
+body {
+    font-size: 24px;
+}
+.green-color {
+    color:green;
+}
+.red-color {
+    color: red;
+}
+.blue-color {
+    color: blue;
+}
+.yellow-color {
+    color: yellow;
+}
+.italic-text {
+    font-style: italic;
+}
+.bold-text{
+    font-weight: bold;
+}
+.xxsmall {
+    font-size: 10px;
+}
+.xsmall {
+    font-size: 20px;
+}
+.small {
+    font-size: 30px;
+}
+.medium {
+    font-size: 40px;
+}
+.large {
+    font-size: 50px;
+}
+.xlarge {
+    font-size: 60px;
+}
+.xxlarge {
+    font-size: 70px;
+}
